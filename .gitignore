@@ -12,3 +12,6 @@ desktop.ini
 .clasp.json
 .clasprc.json
 node_modules/
+
+# Sitio de PFA: tiene su propio repositorio privado (pfa-sitio)
+pfa-sitio/
