@@ -15,3 +15,6 @@ node_modules/
 
 # Sitio de PFA: tiene su propio repositorio privado (pfa-sitio)
 pfa-sitio/
+
+# Brief de Rodent Control: tiene su propio repositorio (brief-rodent-control)
+rodent-control/
